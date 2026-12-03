@@ -5,10 +5,10 @@ public class Livro {
     private boolean disponivel;
 
     public Livro(String titulo, String autor, int anoPublicacao, boolean disponivel){
-    this.titulo = titulo;
-    this.autor = autor;
-    this.anoPublicacao = anoPublicacao;
-    this.disponivel = disponivel;
+        this.titulo = titulo;
+        this.autor = autor;
+        this.anoPublicacao = anoPublicacao;
+        this.disponivel = disponivel;
     }
 
     public String getTitulo() {

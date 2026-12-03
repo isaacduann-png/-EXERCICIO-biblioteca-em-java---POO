@@ -9,7 +9,7 @@ import java.util.Scanner;
 
 
          int loop = 1;
-         while( loop == 1){
+         while( loop == 1) {
              System.out.print("titulo: ");
              String titulo = sc.nextLine();
 
@@ -25,22 +25,21 @@ import java.util.Scanner;
              System.out.println("continuar? (s/n)");
 
              int i = 1;
-             while(i == 1){
+             while (i == 1) {
                  String continuar = sc.nextLine();
-                 if (continuar.equalsIgnoreCase("s")){
+                 if (continuar.equalsIgnoreCase("s")) {
                      break;
-                 }else if(continuar.equalsIgnoreCase("n")){
-                     loop+=1;
+                 } else if (continuar.equalsIgnoreCase("n")) {
+                     loop += 1;
                      break;
-                 }else{
+                 } else {
                      System.out.println("caractere inválido. tente novamente.");
 
-                }
+                 }
              }
          };
          biblioteca.listarLivros();
          sc.close();
-
      }
 
  }
