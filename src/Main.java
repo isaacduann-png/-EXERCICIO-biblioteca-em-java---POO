@@ -14,7 +14,7 @@ import java.util.Scanner;
              String autor = sc.nextLine();
 
              System.out.println("ano de publicação: ");
-             String anoPublicacao = sc.nextLine();
+             int anoPublicacao = sc.nextInt();
 
              biblioteca.adicionarLivro(new Livro(titulo, autor, anoPublicacao, true));
 

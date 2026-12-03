@@ -1,10 +1,10 @@
 public class Livro {
     private String titulo;
     private String autor;
-    private String anoPublicacao;
+    private int anoPublicacao;
     private boolean disponivel;
 
-    public Livro(String titulo, String autor, String anoPublicacao, boolean disponivel){
+    public Livro(String titulo, String autor, int anoPublicacao, boolean disponivel){
     this.titulo = titulo;
     this.autor = autor;
     this.anoPublicacao = anoPublicacao;
@@ -58,10 +58,9 @@ public class Livro {
     @Override
     public String toString() {
         return "livro{" +
-                "titulo='" + titulo + '-' +
-                ", autor='" + autor + '-' +
-                ", anoPublicacao='" + anoPublicacao + '-' +
-                ", disponivel=" + disponivel +
-                '}';
+                "titulo: " + titulo + " - " +
+                "autor: " + autor + " - " +
+                anoPublicacao + " - " +
+                (disponivel ? "Disponivel" : "Emprestado");
     }
 }
