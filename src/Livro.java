@@ -27,11 +27,11 @@ public class Livro {
         this.autor = autor;
     }
 
-    public String getAnoPublicacao() {
+    public int getAnoPublicacao() {
         return anoPublicacao;
     }
 
-    public void setAnoPublicacao(String anoPublicacao) {
+    public void setAnoPublicacao(int anoPublicacao) {
         this.anoPublicacao = anoPublicacao;
     }
 
@@ -57,7 +57,7 @@ public class Livro {
 
     @Override
     public String toString() {
-        return "livro{" +
+        return "livro -> " +
                 "titulo: " + titulo + " - " +
                 "autor: " + autor + " - " +
                 anoPublicacao + " - " +
