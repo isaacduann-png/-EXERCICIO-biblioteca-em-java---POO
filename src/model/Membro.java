@@ -1,4 +1,7 @@
+package model;
 import java.util.ArrayList;
+
+import service.Biblioteca;
 
 public class Membro {
     private String nome;

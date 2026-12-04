@@ -1,4 +1,8 @@
+package service;
 import java.util.ArrayList;
+
+import model.Livro;
+import model.Membro;
 
 public class Biblioteca {
     private String nome;
