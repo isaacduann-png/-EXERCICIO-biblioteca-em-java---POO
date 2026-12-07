@@ -44,18 +44,6 @@ public class Livro {
         this.disponivel = disponivel;
     }
 
-    public boolean emprestar(){
-        if(isDisponivel()){
-            setDisponivel(false);
-            return true;
-        }else{
-            return false;
-        }
-    }
-    public void devolver(){
-        setDisponivel(true);
-    }
-
     @Override
     public String toString() {
         return "livro -> " +

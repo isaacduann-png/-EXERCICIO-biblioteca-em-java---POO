@@ -1,48 +1,30 @@
-import java.util.Scanner;
-
-import model.Livro;
 import service.Biblioteca;
+import ui.menu;
+import model.*;
 
  public class Main {
      public static void main(String[] args){
-         Scanner sc = new Scanner(System.in);
-         Biblioteca biblioteca = new Biblioteca("teste");
+        Biblioteca biblioteca = new Biblioteca("teste");
 
-         System.out.println("bem vindo à " + biblioteca.getNome());
+        Livro livro1 = new Livro("silmarilion", "tolkien", 1999, true);
+        biblioteca.adicionarLivro(livro1);
+        Livro livro2 = new Livro("brás cubas", "machado de assis", 1999, true);
+        biblioteca.adicionarLivro(livro2);
+        Livro livro3 = new Livro("hp", "jk rowling", 1999, true);
+        biblioteca.adicionarLivro(livro3);
+        Livro livro4 = new Livro("lotr", "tolkien", 1999, true);
+        biblioteca.adicionarLivro(livro4);
 
+        Membro membro1 = new Membro("marcuz", "001");
+        biblioteca.adicionarMembro(membro1);
+        Membro membro2 = new Membro("joão", "002");
+        biblioteca.adicionarMembro(membro2);
+        Membro membro3 = new Membro("maria", "003");
+        biblioteca.adicionarMembro(membro3);
 
-         int loop = 1;
-         while( loop == 1) {
-             System.out.print("titulo: ");
-             String titulo = sc.nextLine();
+        
 
-             System.out.println("autor: ");
-             String autor = sc.nextLine();
-
-             System.out.println("ano de publicação: ");
-             int anoPublicacao = Integer.parseInt(sc.nextLine());
-
-
-             biblioteca.adicionarLivro(new Livro(titulo, autor, anoPublicacao, true));
-
-             System.out.println("continuar? (s/n)");
-
-             int i = 1;
-             while (i == 1) {
-                 String continuar = sc.nextLine();
-                 if (continuar.equalsIgnoreCase("s")) {
-                     break;
-                 } else if (continuar.equalsIgnoreCase("n")) {
-                     loop += 1;
-                     break;
-                 } else {
-                     System.out.println("caractere inválido. tente novamente.");
-
-                 }
-             }
-         };
-         biblioteca.listarLivros();
-         sc.close();
+        menu.iniciar(biblioteca);
      }
 
  }

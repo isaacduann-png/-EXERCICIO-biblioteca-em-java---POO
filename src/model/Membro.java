@@ -1,8 +1,6 @@
 package model;
 import java.util.ArrayList;
 
-import service.Biblioteca;
-
 public class Membro {
     private String nome;
     private String matricula;
@@ -28,8 +26,23 @@ public class Membro {
     public void adicionarLivro(Livro livro){
         livrosEmprestados.add(livro);
     }
+    public void removerLivro(Livro livro){
+        livrosEmprestados.remove(livro);
+    }
+    public boolean possuiLivro(Livro livro){
+        return livrosEmprestados.contains(livro);
+    }
 
-    public void pegarEmprestado(Biblioteca biblioteca, Livro livro){
-        biblioteca.emprestarLivro(this, livro);
+
+    @Override
+    public String toString() {
+        ArrayList<String> titulos = new ArrayList<>();
+        for (Livro livro : livrosEmprestados){
+        titulos.add(livro.getTitulo());}
+
+        return "membro -> " +
+                "nome:" + nome + " - " +
+                "matricula: " + matricula + " - " + 
+                "livros:" + titulos;
     }
 }
